@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://sctcamp.com">SCTCamp</a>
+  ·
   <a href="https://github.com/scotti1i/seedance-2.0-superprompt">Seedance Superprompt</a>
   ·
   <a href="https://github.com/scotti1i/gmv-max-diagnosis-framework">GMV Max Framework</a>
