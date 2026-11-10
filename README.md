@@ -22,6 +22,8 @@
 
 I turn messy operator knowledge into AI workflows that can be reused, audited, and improved.
 
+I’m Scott, the founder of [SCTCamp](https://sctcamp.com/en/about), where I publish practical AI workflows for cross-border sellers.
+
 The current focus is cross-border ecommerce, video generation, and decision systems: places where product judgment, market data, and prompt-native tooling have to work together.
 
 ## Featured Systems
