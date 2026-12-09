@@ -37,6 +37,8 @@ The current focus is cross-border ecommerce, video generation, and decision syst
 
 ## Agent Skills
 
+Available in the WorkBuddy marketplace: [Everyday product photos](https://www.workbuddy.cn/share/asset?shareCode=RCi7JwLqRFOdBetcGqB7hr&sig=9rqwZWjyyHjGOV38) and [Talking-head video editing](https://www.workbuddy.cn/share/asset?shareCode=0TD80HCRfBLaRvJfVFLonn&sig=IdTASbXdBMA5wmqj).
+
 Browse the [SCTCamp skill directory on Hugging Face](https://huggingface.co/spaces/Scotti1i/sctcamp-agent-skills) for installation commands and downloadable WorkBuddy packages.
 
 - **Product content** · [Evidence-based product scripts](https://skills.sh/scotti1i/sct-camp/sales-script-evidence) · [Everyday product photos](https://skills.sh/scotti1i/lifestyle-image/lifestyle-image) · [Product landing pages](https://skills.sh/scotti1i/sct-landing-page/sct-landing-page)
