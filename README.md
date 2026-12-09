@@ -35,6 +35,14 @@ The current focus is cross-border ecommerce, video generation, and decision syst
 | [seedance-2.0-superprompt](https://github.com/scotti1i/seedance-2.0-superprompt) | A portable prompt skill for writing, auditing, and fixing ByteDance Seedance 2.0 video-generation prompts. | Public / MIT |
 | [gmv-max-diagnosis-framework](https://github.com/scotti1i/gmv-max-diagnosis-framework) | A bilingual TikTok Shop GMV Max diagnostic framework built from campaign-level operating experience. | Public / MIT |
 
+## Agent Skills
+
+- **Product content** · [Evidence-based product scripts](https://skills.sh/scotti1i/sct-camp/sales-script-evidence) · [Everyday product photos](https://skills.sh/scotti1i/lifestyle-image/lifestyle-image) · [Product landing pages](https://skills.sh/scotti1i/sct-landing-page/sct-landing-page)
+- **Video** · [Seedance prompts](https://skills.sh/scotti1i/seedance-2.0-superprompt/seedance) · [Video remix](https://skills.sh/scotti1i/video-remix/sct-video-remix) · [Talking-head editing](https://skills.sh/scotti1i/talking-head-video-factory/talkinghead-edit) · [Commerce video editing](https://skills.sh/scotti1i/commerce-video-edit-automation-day04/commerce-video-edit)
+- **Local workflows** · [Obsidian vault keeper](https://skills.sh/scotti1i/vault-keeper/vault-keeper) · [Agent skill library keeper](https://skills.sh/scotti1i/skill-keeper/skill-keeper)
+
+[Video cover workflow notes](https://skills.sh/scotti1i/talking-head-video-factory/video-cover-factory) are also available. The public copy is missing its reference-preparation script and style guides.
+
 ## Operating Principles
 
 - Product judgment before implementation.
