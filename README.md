@@ -37,7 +37,13 @@ The current focus is cross-border ecommerce, video generation, and decision syst
 
 ## Agent Skills
 
-Available in the WorkBuddy marketplace: [Everyday product photos](https://www.workbuddy.cn/share/asset?shareCode=RCi7JwLqRFOdBetcGqB7hr&sig=9rqwZWjyyHjGOV38) and [Talking-head video editing](https://www.workbuddy.cn/share/asset?shareCode=0TD80HCRfBLaRvJfVFLonn&sig=IdTASbXdBMA5wmqj).
+### WorkBuddy marketplace
+
+- **Product content** · [Everyday product photos](https://www.workbuddy.cn/share/asset?shareCode=RCi7JwLqRFOdBetcGqB7hr&sig=9rqwZWjyyHjGOV38) · [Evidence-based product scripts](https://www.workbuddy.cn/share/asset?shareCode=d20fwQZdaMY6OxbDFVRTu0&sig=yQAD2UzL2NS1LtDx)
+- **Video** · [Talking-head video editing](https://www.workbuddy.cn/share/asset?shareCode=0TD80HCRfBLaRvJfVFLonn&sig=IdTASbXdBMA5wmqj) · [Batch editing for product videos](https://www.workbuddy.cn/share/asset?shareCode=inViTzZV2S1ZJBtNpV7K4t&sig=g3PgiW2w1MiZTCz3) · [Product video remixes and variations](https://www.workbuddy.cn/share/asset?shareCode=oyEi7OjfIdhf3P5vY5i0Pn&sig=kmcu4Vv_q_ddLETJ) · [Seedance video prompts](https://www.workbuddy.cn/share/asset?shareCode=Jy8nunEs8r0RoLiKCWSGGW&sig=kFq7bTd4nLShyNe8)
+- **Local workflows** · [Obsidian vault keeper](https://www.workbuddy.cn/share/asset?shareCode=CuXnSVvIzNecJZBPMZ6GW3&sig=IiXRgf5h08T5Ydi0)
+
+### Downloads and installation
 
 Browse the [SCTCamp skill directory on Hugging Face](https://huggingface.co/spaces/Scotti1i/sctcamp-agent-skills) for installation commands and downloadable WorkBuddy packages.
 
