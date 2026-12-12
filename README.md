@@ -39,9 +39,9 @@ The current focus is cross-border ecommerce, video generation, and decision syst
 
 ### WorkBuddy marketplace
 
-- **Product content** · [Everyday product photos](https://www.workbuddy.cn/share/asset?shareCode=RCi7JwLqRFOdBetcGqB7hr&sig=9rqwZWjyyHjGOV38) · [Evidence-based product scripts](https://www.workbuddy.cn/share/asset?shareCode=d20fwQZdaMY6OxbDFVRTu0&sig=yQAD2UzL2NS1LtDx)
+- **Product content** · [Everyday product photos](https://www.workbuddy.cn/share/asset?shareCode=RCi7JwLqRFOdBetcGqB7hr&sig=9rqwZWjyyHjGOV38) · [Evidence-based product scripts](https://www.workbuddy.cn/share/asset?shareCode=d20fwQZdaMY6OxbDFVRTu0&sig=yQAD2UzL2NS1LtDx) · [Product landing pages](https://www.workbuddy.cn/share/asset?shareCode=1Whliel8ysn3ZnyhXErV4z&sig=EfhCZg8t80KTfPfn)
 - **Video** · [Talking-head video editing](https://www.workbuddy.cn/share/asset?shareCode=0TD80HCRfBLaRvJfVFLonn&sig=IdTASbXdBMA5wmqj) · [Batch editing for product videos](https://www.workbuddy.cn/share/asset?shareCode=inViTzZV2S1ZJBtNpV7K4t&sig=g3PgiW2w1MiZTCz3) · [Product video remixes and variations](https://www.workbuddy.cn/share/asset?shareCode=oyEi7OjfIdhf3P5vY5i0Pn&sig=kmcu4Vv_q_ddLETJ) · [Seedance video prompts](https://www.workbuddy.cn/share/asset?shareCode=Jy8nunEs8r0RoLiKCWSGGW&sig=kFq7bTd4nLShyNe8)
-- **Local workflows** · [Obsidian vault keeper](https://www.workbuddy.cn/share/asset?shareCode=CuXnSVvIzNecJZBPMZ6GW3&sig=IiXRgf5h08T5Ydi0)
+- **Local workflows** · [Obsidian vault keeper](https://www.workbuddy.cn/share/asset?shareCode=CuXnSVvIzNecJZBPMZ6GW3&sig=IiXRgf5h08T5Ydi0) · [Agent skill library keeper](https://www.workbuddy.cn/share/asset?shareCode=vX2XowdxT4dyuapFSPuVU9&sig=Qyit_hIc8TD_OUs5)
 
 ### Downloads and installation
 
